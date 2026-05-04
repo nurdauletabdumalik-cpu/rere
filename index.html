@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+      body {
+        background-color: black;
+        margin-top: 100px;
+      }
+      .container {
+        background-color: rgb(38, 38, 38);
+        height: 600px;
+        width: 1200px;
+        border-radius: 30px;
+        position: relative;
+      }
+      .container img {
+        padding: 20px;
+        height: 40px;
+        margin-left: 50px;
+        margin-top: 50px;
+      }
+      .container h1 {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 42px;
+        margin-left: 50px;
+      }
+      .lll {
+        position: absolute;
+        margin-top: 200px;
+      }
+      .container p {
+        margin-left: 50px;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .cart1 {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        background: linear-gradient(90deg, #cca4ff, #6a5cff);
+        width: 300px;
+        padding: 20px;
+        border-radius: 20px;
+      }
+      .cart2 {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        background: linear-gradient(90deg, #4e3e64, #86724a, rgb(100, 53, 53));
+        width: 300px;
+        padding: 30px;
+        border-radius: 20px;
+      }
+      .cart3 {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        background: linear-gradient(90deg, #ffe570, #f478ff);
+        width: 300px;
+        padding: 30px;
+        border-radius: 20px;
+      }
+      .carts {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+      }
+    </style>
+    <div style="display: flex; align-items: center; justify-content: center">
+      <div class="container">
+        <img src="/image.png" alt="" />
+        <h1>
+          Смотрите фильмы <br />
+          и сериалы целый месяц <br />
+          за
+        </h1>
+        <p>Для 4-х аккаунтов</p>
+        <p>Без рекламы и интернета</p>
+        <p>Смотрите на смартфонах, планшетах и телевизорах</p>
+        <button
+          style="
+            margin-left: 50px;
+            padding: 15px 40px;
+            font-size: 18px;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            background: linear-gradient(90deg, #ff5f6d, #6a5cff);
+            margin-top: 30px;
+          "
+        >
+          Авторизоваться
+        </button>
+        <img
+          style="
+            position: absolute;
+            margin-top: -200px;
+            margin-left: -170px;
+            height: 50px;
+          "
+          class="lll"
+          src="/image copy.png"
+          alt=""
+        />
+        <div>
+          <img
+            style="
+              height: 500px;
+              position: absolute;
+              margin-left: 570px;
+              margin-top: -500px;
+              border-radius: 50px;
+            "
+            src="/AdobeExpressPhotos_cf2f18114ec74ae484fda375bfc580d7_CopyEdited.png"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <div class="text">
+      <h1
+        style="
+          color: white;
+          font-family: Arial, Helvetica, sans-serif;
+          text-align: center;
+          padding: 70px;
+          font-size: 50px;
+        "
+      >
+        Что ещё в подписке:
+      </h1>
+      <div class="carts">
+        <div class="cart1">
+          <h2>Музыка</h2>
+          <p>
+            Слушайте миллионы треков <br />
+            в высоком качестве <br />
+            и без рекламы
+          </p>
+        </div>
+        <div class="cart2">
+          <h2>Яндекс Книги</h2>
+          <p>
+            Читайте и слушайте бестселлеры, <br />
+            комиксы и аудиокниги
+          </p>
+        </div>
+        <div class="cart3">
+          <h2>Кешбэк с Яндекс Плюс</h2>
+          <p>
+            Получайте кешбэк баллами <br />
+            Плюса в Go, Заправках и Афише
+          </p>
+        </div>
+      </div>
+      <div
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 100px;
+        "
+      >
+        <button
+          style="
+            margin-left: 50px;
+            padding: 20px 100px;
+            font-size: 18px;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            background: linear-gradient(90deg, #ff5f6d, #6a5cff);
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+          "
+        >
+          Авторизоваться
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
